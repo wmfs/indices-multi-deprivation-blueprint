@@ -1,3 +1,31 @@
+## [1.10.1](https://github.com/wmfs/indices-multi-deprivation-blueprint/compare/v1.10.0...v1.10.1) (2026-12-14)
+
+### Bug Fix(es) :bug:
+
+* [sc-34748] Chip topSpacing to spacing ([#995](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/995)) ([a70d685](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/a70d6854f5a9dc98df874f76df539182eff430be))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#978](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/978)) ([1c71d48](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/1c71d489ec91fbcc6e6c570c32147a575c7f4e86))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#979](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/979)) ([d4b1572](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/d4b15724226eff40980cccc3b52e6bce47844d7c))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#982](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/982)) ([cb668d6](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/cb668d6629332ef924f72490c026a7cf6788066a))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#985](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/985)) ([4277e50](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/4277e507dccfa3da129375135ea06507ac99f7c3))
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#986](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/986)) ([b32e2d9](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/b32e2d9f56a748105ee6bf20b38c1310c42dcaf0))
+* **deps-dev:** update dependency @wmfs/tymly to v1.326.0 ([#980](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/980)) ([b28f8f7](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/b28f8f7e26ba9e85695c1db83f842ece97a5d9fd))
+* **deps-dev:** update dependency @wmfs/tymly to v1.327.0 ([#981](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/981)) ([ae54b0f](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/ae54b0fb89e5de5e946fbf03a2d790e0280523c2))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#984](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/984)) ([36455fa](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/36455fac34bd435c139bea7aed8fde4a44478c54))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#991](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/991)) ([0762cd0](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/0762cd03beb4e6f45ca1f05cc0b21ac3df29dad1))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.58.0 ([#983](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/983)) ([59635ef](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/59635ef2c136485c305b55d6e5e0130e96541f1e))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.356.0 ([#987](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/987)) ([3231f26](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/3231f264239e8ada2cef7f711b693cd2fdbf37b7))
+* **deps-dev:** update dependency @wmfs/tymly-pg-plugin to v1.357.0 ([#989](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/989)) ([e50f2b8](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/e50f2b8143fbd069020fcee09dc587d2b1b207e3))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#992](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/992)) ([4701b31](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/4701b31406dbdd6ab6d6c06ade123146ff1c377d))
+* **deps-dev:** update dependency semantic-release to v26 ([#993](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/993)) ([0bb7821](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/0bb78218e6483b272b2489f84be13deb06ef0212))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([c5a5278](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/c5a52780f23fa7ee9d2f73df0f05e9499c16baa4))
+* use wmfs/tymly-ci@1 [sc-34622] ([#990](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/990)) ([62d3fa5](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/62d3fa59e18d207cad15e73db9f8f6bff9662857))
+
 ## [1.10.0](https://github.com/wmfs/indices-multi-deprivation-blueprint/compare/v1.9.0...v1.10.0) (2026-11-02)
 
 ### Build system dependencies :hammer:
