@@ -1,3 +1,9 @@
+## [1.11.0](https://github.com/wmfs/indices-multi-deprivation-blueprint/compare/v1.10.1...v1.11.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#996](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/996)) ([e0efa4a](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/e0efa4aada74528459b863e3e5510f9fee261969))
+
 ## [1.10.1](https://github.com/wmfs/indices-multi-deprivation-blueprint/compare/v1.10.0...v1.10.1) (2026-12-14)
 
 ### Bug Fix(es) :bug:
