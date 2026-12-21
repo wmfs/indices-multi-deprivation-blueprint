@@ -1,3 +1,15 @@
+## [1.12.0](https://github.com/wmfs/indices-multi-deprivation-blueprint/compare/v1.11.0...v1.12.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-34765] Chip → Tag and TagGroup, and Icon size and altText ([#999](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/999)) ([cc2bbee](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/cc2bbee925bfd6b7566ab2c1f26a4650d5e4b895))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#998](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/998)) ([e6fbb53](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/e6fbb5312c09dc7627a4597e84badf1867a47a72))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.59.0 ([#997](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/997)) ([7e2e18d](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/7e2e18dce75a9e188b6bf18a3c6a1f7763b6b1bf))
+* **deps-dev:** update devdependencies (non-major) ([#994](https://github.com/wmfs/indices-multi-deprivation-blueprint/issues/994)) ([627b3c5](https://github.com/wmfs/indices-multi-deprivation-blueprint/commit/627b3c5e1a8adb8a3efa256da4fc9eb4e87516bb))
+
 ## [1.11.0](https://github.com/wmfs/indices-multi-deprivation-blueprint/compare/v1.10.1...v1.11.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
